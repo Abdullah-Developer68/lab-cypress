@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 30px auto; }
+    form { margin: 15px 0; }
+  </style>
+</head>
+<body>
+  <h1>Library</h1>
+
+  <form id="login-form">
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button id="login-btn">Login</button>
+  </form>
+  <button id="logout-btn" hidden>Logout</button>
+
+  <p id="message"></p>
+
+  <form id="search-form">
+    <input id="search" placeholder="Search by title">
+    <button id="search-btn">Search</button>
+  </form>
+
+  <p id="loading" hidden>Loading...</p>
+  <ul id="books"></ul>
+  <p>Cart: <span id="cart-count">0</span></p>
+
+  <h2>Add Book</h2>
+  <form id="book-form">
+    <input id="title" placeholder="Title">
+    <input id="author" placeholder="Author">
+    <button id="save-btn">Save</button>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+</html>
